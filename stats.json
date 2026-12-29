@@ -1,0 +1,48 @@
+{
+ "repo": "17000-permits-apis-for-agents-by-agentpopulation",
+ "title": "Permits and inspections API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 17111,
+ "unique_urls": 17111,
+ "services": 3042,
+ "formats": {
+  "json": 16082,
+  "xml": 489,
+  "geojson": 166,
+  "csv": 374
+ },
+ "categories": {
+  "Government & Open Data": 8114,
+  "Navigation & Geo/Maps": 5158,
+  "Transport & Mobility": 1246,
+  "Hydrology & Oceans": 839,
+  "Environment": 598,
+  "Weather & Climate": 418,
+  "Statistics & Economy": 209,
+  "Energy": 146,
+  "Hazards": 128,
+  "Health": 88,
+  "Aviation": 72,
+  "Finance": 60,
+  "Maritime": 25,
+  "Science": 10
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `permit, permits, inspection, inspections`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Permits_and_inspections_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 17111
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
